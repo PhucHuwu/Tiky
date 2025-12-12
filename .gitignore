@@ -5,3 +5,5 @@ __pycache__
 *.md
 !README.md
 .DS_Store
+backend/models/saved/
+backend/data/datasets/
